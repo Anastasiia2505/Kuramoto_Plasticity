@@ -1,0 +1,34 @@
+# Kuramoto oscillators with coupling and conduction-velocity plasticity
+
+Simulations of Kuramoto phase oscillators with Hebbian coupling plasticity (K_ij),
+fixed conduction delays, and activity-dependent conduction-velocity (myelin) plasticity
+on a ring (tau_ij = d_ij / v_ij). Builds on Niyogi & English (2009) and Karimian et al. (2019).
+
+## Layout
+
+```
+code/                         Python scripts (numpy + matplotlib)
+  1_coupling_plasticity/      Hebbian K_ij plasticity, no delays (Niyogi & English replication)
+    sweeps/                   parameter sweeps and phase diagrams
+  2_fixed_delay/              coupling plasticity with a fixed time delay
+    sweeps/
+  3_ring/                     oscillators on a ring, distance-dependent delays
+    simulations/              single ring runs and real-time visualisations
+    sweeps/                   K / v phase diagrams on the ring
+    velocity_plasticity_pairwise/       pairwise Hebbian velocity rule (Karimian)
+    velocity_plasticity_glial_myelin/   glial source-axon rule and myelination/demyelination split
+    karimian_figure1/         Karimian et al. Figure 1 replication
+    karimian_figure7/         Karimian et al. Figure 7 replication, state classification, profiles
+
+results/                      figures (.png) and saved data (.npz/.json), same structure as code/
+```
+
+## Running
+
+```
+pip install -r requirements.txt
+python code/3_ring/simulations/Ring_simulation.py
+```
+
+Scripts write their figures and `.npz` files to the current directory; move them into the
+matching `results/` folder to keep things tidy.
