@@ -1,0 +1,74 @@
+[
+  {
+    "result": "characterized",
+    "characteristic": "1.5,d",
+    "char_frac": 1.0,
+    "secondary": null,
+    "secondary_frac": null,
+    "erratic_frac": 0.0,
+    "n_trials": 50,
+    "note": null,
+    "x": 0.0,
+    "y": 0.02
+  },
+  {
+    "result": "characterized",
+    "characteristic": "0,s",
+    "char_frac": 1.0,
+    "secondary": null,
+    "secondary_frac": null,
+    "erratic_frac": 0.0,
+    "n_trials": 50,
+    "note": null,
+    "x": 2.0,
+    "y": 0.02
+  },
+  {
+    "result": "characterized",
+    "characteristic": "0,s",
+    "char_frac": 1.0,
+    "secondary": null,
+    "secondary_frac": null,
+    "erratic_frac": 0.0,
+    "n_trials": 50,
+    "note": null,
+    "x": 5.0,
+    "y": 0.02
+  },
+  {
+    "result": "characterized",
+    "characteristic": "0,s",
+    "char_frac": 0.98,
+    "secondary": null,
+    "secondary_frac": null,
+    "erratic_frac": 0.02,
+    "n_trials": 50,
+    "note": null,
+    "x": 2.0,
+    "y": 0.1
+  },
+  {
+    "result": "characterized",
+    "characteristic": "0,s",
+    "char_frac": 1.0,
+    "secondary": null,
+    "secondary_frac": null,
+    "erratic_frac": 0.0,
+    "n_trials": 50,
+    "note": null,
+    "x": 5.0,
+    "y": 0.1
+  },
+  {
+    "result": "characterized",
+    "characteristic": "0,s",
+    "char_frac": 0.98,
+    "secondary": null,
+    "secondary_frac": null,
+    "erratic_frac": 0.02,
+    "n_trials": 50,
+    "note": null,
+    "x": 10.0,
+    "y": 0.1
+  }
+]
