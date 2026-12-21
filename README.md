@@ -19,6 +19,7 @@ code/                         Python scripts (numpy + matplotlib)
     velocity_plasticity_glial_myelin/   glial source-axon rule and myelination/demyelination split
     karimian_figure1/         Karimian et al. Figure 1 replication
     karimian_figure7/         Karimian et al. Figure 7 replication, state classification, profiles
+    figure7_myelin/           Figure 7 protocol with glial and myelination/demyelination velocity rules
 
 results/                      figures (.png) and saved data (.npz/.json), same structure as code/
 ```
