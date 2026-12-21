@@ -1,0 +1,957 @@
+[
+ {
+  "x": 0,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 0,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0.14,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 0.14,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0.14,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0.14,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0.14,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0.14,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0.14,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "1.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1.5,d": 50
+  }
+ },
+ {
+  "x": 0.5,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 0.5,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.02,
+  "counts": {
+   "0.5,d": 42,
+   "1,d": 7,
+   "erratic": 1
+  }
+ },
+ {
+  "x": 0.5,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.02,
+  "counts": {
+   "0.5,d": 49,
+   "erratic": 1
+  }
+ },
+ {
+  "x": 0.5,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0.5,d": 50
+  }
+ },
+ {
+  "x": 0.5,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0.5,d": 50
+  }
+ },
+ {
+  "x": 0.5,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0.5,d": 50
+  }
+ },
+ {
+  "x": 0.5,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0.5,d": 50
+  }
+ },
+ {
+  "x": 1,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 1,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0.5,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0.5,d": 50
+  }
+ },
+ {
+  "x": 1,
+  "y": 0.02,
+  "result": "with_secondary",
+  "characteristic": "0.5,d",
+  "secondary": "0,d",
+  "n_trials": 50,
+  "erratic_frac": 0.02,
+  "counts": {
+   "0,d": 24,
+   "erratic": 1,
+   "0.5,d": 25
+  }
+ },
+ {
+  "x": 1,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.02,
+  "counts": {
+   "0,d": 44,
+   "0.5,d": 5,
+   "erratic": 1
+  }
+ },
+ {
+  "x": 1,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 45,
+   "0.5,d": 5
+  }
+ },
+ {
+  "x": 1,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 48,
+   "0.5,d": 2
+  }
+ },
+ {
+  "x": 1,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.02,
+  "counts": {
+   "0,d": 47,
+   "0.5,d": 2,
+   "erratic": 1
+  }
+ },
+ {
+  "x": 2,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 2,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 2,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 2,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 2,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 2,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 2,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 3,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 3,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 3,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 3,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 3,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 3,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 3,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 49,
+   "0,s": 1
+  }
+ },
+ {
+  "x": 4,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 4,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 4,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 4,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 4,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 49,
+   "0,s": 1
+  }
+ },
+ {
+  "x": 4,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 48,
+   "0,s": 2
+  }
+ },
+ {
+  "x": 4,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 47,
+   "0,s": 3
+  }
+ },
+ {
+  "x": 5,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 5,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 5,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 5,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 5,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 48,
+   "0,s": 2
+  }
+ },
+ {
+  "x": 5,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 46,
+   "0,s": 4
+  }
+ },
+ {
+  "x": 5,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 45,
+   "0,s": 5
+  }
+ },
+ {
+  "x": 6,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 6,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 6,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 6,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 48,
+   "0,s": 2
+  }
+ },
+ {
+  "x": 6,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 45,
+   "0,s": 5
+  }
+ },
+ {
+  "x": 6,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 44,
+   "0,s": 6
+  }
+ },
+ {
+  "x": 6,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 44,
+   "0,s": 6
+  }
+ },
+ {
+  "x": 8,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 8,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 8,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 8,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 46,
+   "0,s": 4
+  }
+ },
+ {
+  "x": 8,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 44,
+   "0,s": 6
+  }
+ },
+ {
+  "x": 8,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 42,
+   "0,s": 8
+  }
+ },
+ {
+  "x": 8,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 41,
+   "0,s": 9
+  }
+ },
+ {
+  "x": 10,
+  "y": 0.0,
+  "result": "characterized",
+  "characteristic": "1,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "1,d": 50
+  }
+ },
+ {
+  "x": 10,
+  "y": 0.01,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 50
+  }
+ },
+ {
+  "x": 10,
+  "y": 0.02,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 49,
+   "0,s": 1
+  }
+ },
+ {
+  "x": 10,
+  "y": 0.04,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 44,
+   "0,s": 6
+  }
+ },
+ {
+  "x": 10,
+  "y": 0.06,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 42,
+   "0,s": 8
+  }
+ },
+ {
+  "x": 10,
+  "y": 0.08,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 41,
+   "0,s": 9
+  }
+ },
+ {
+  "x": 10,
+  "y": 0.1,
+  "result": "characterized",
+  "characteristic": "0,d",
+  "secondary": null,
+  "n_trials": 50,
+  "erratic_frac": 0.0,
+  "counts": {
+   "0,d": 40,
+   "0,s": 10
+  }
+ }
+]

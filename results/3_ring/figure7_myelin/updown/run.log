@@ -1,0 +1,190 @@
+RULE=updown N=100 trials=50 v in [0.02, 0.5] out=results_updown
+updown: 0 done, 3350 to run on 4 workers
+[20/3350] 0.1 min, ETA 23 min
+[40/3350] 0.3 min, ETA 23 min
+[60/3350] 0.4 min, ETA 22 min
+[80/3350] 0.5 min, ETA 21 min
+[100/3350] 0.6 min, ETA 20 min
+[120/3350] 0.7 min, ETA 20 min
+[140/3350] 0.8 min, ETA 19 min
+[160/3350] 1.0 min, ETA 19 min
+[180/3350] 1.1 min, ETA 19 min
+[200/3350] 1.2 min, ETA 19 min
+[220/3350] 1.3 min, ETA 18 min
+[240/3350] 1.4 min, ETA 18 min
+[260/3350] 1.5 min, ETA 18 min
+[280/3350] 1.6 min, ETA 18 min
+[300/3350] 1.7 min, ETA 18 min
+[320/3350] 1.9 min, ETA 18 min
+[340/3350] 2.0 min, ETA 17 min
+[360/3350] 2.1 min, ETA 17 min
+[380/3350] 2.2 min, ETA 17 min
+[400/3350] 2.3 min, ETA 17 min
+[420/3350] 2.4 min, ETA 17 min
+[440/3350] 2.5 min, ETA 17 min
+[460/3350] 2.6 min, ETA 17 min
+[480/3350] 2.7 min, ETA 16 min
+[500/3350] 2.8 min, ETA 16 min
+[520/3350] 3.0 min, ETA 16 min
+[540/3350] 3.1 min, ETA 16 min
+[560/3350] 3.2 min, ETA 16 min
+[580/3350] 3.3 min, ETA 16 min
+[600/3350] 3.4 min, ETA 16 min
+[620/3350] 3.5 min, ETA 15 min
+[640/3350] 3.6 min, ETA 15 min
+[660/3350] 3.7 min, ETA 15 min
+[680/3350] 3.8 min, ETA 15 min
+[700/3350] 4.0 min, ETA 15 min
+[720/3350] 4.1 min, ETA 15 min
+[740/3350] 4.2 min, ETA 15 min
+[760/3350] 4.3 min, ETA 15 min
+[780/3350] 4.5 min, ETA 15 min
+[800/3350] 4.6 min, ETA 15 min
+[820/3350] 4.7 min, ETA 14 min
+[840/3350] 4.8 min, ETA 14 min
+[860/3350] 4.9 min, ETA 14 min
+[880/3350] 5.0 min, ETA 14 min
+[900/3350] 5.1 min, ETA 14 min
+[920/3350] 5.2 min, ETA 14 min
+[940/3350] 5.3 min, ETA 14 min
+[960/3350] 5.4 min, ETA 14 min
+[980/3350] 5.5 min, ETA 13 min
+[1000/3350] 5.7 min, ETA 13 min
+[1020/3350] 5.8 min, ETA 13 min
+[1040/3350] 5.9 min, ETA 13 min
+[1060/3350] 6.0 min, ETA 13 min
+[1080/3350] 6.1 min, ETA 13 min
+[1100/3350] 6.2 min, ETA 13 min
+[1120/3350] 6.3 min, ETA 13 min
+[1140/3350] 6.4 min, ETA 12 min
+[1160/3350] 6.5 min, ETA 12 min
+[1180/3350] 6.6 min, ETA 12 min
+[1200/3350] 6.7 min, ETA 12 min
+[1220/3350] 6.8 min, ETA 12 min
+[1240/3350] 6.9 min, ETA 12 min
+[1260/3350] 7.0 min, ETA 12 min
+[1280/3350] 7.1 min, ETA 12 min
+[1300/3350] 7.2 min, ETA 11 min
+[1320/3350] 7.3 min, ETA 11 min
+[1340/3350] 7.5 min, ETA 11 min
+[1360/3350] 7.6 min, ETA 11 min
+[1380/3350] 7.7 min, ETA 11 min
+[1400/3350] 7.8 min, ETA 11 min
+[1420/3350] 7.9 min, ETA 11 min
+[1440/3350] 8.0 min, ETA 11 min
+[1460/3350] 8.1 min, ETA 10 min
+[1480/3350] 8.2 min, ETA 10 min
+[1500/3350] 8.3 min, ETA 10 min
+[1520/3350] 8.4 min, ETA 10 min
+[1540/3350] 8.5 min, ETA 10 min
+[1560/3350] 8.7 min, ETA 10 min
+[1580/3350] 8.8 min, ETA 10 min
+[1600/3350] 8.9 min, ETA 10 min
+[1620/3350] 9.0 min, ETA 10 min
+[1640/3350] 9.1 min, ETA 10 min
+[1660/3350] 9.3 min, ETA 9 min
+[1680/3350] 9.4 min, ETA 9 min
+[1700/3350] 9.5 min, ETA 9 min
+[1720/3350] 9.6 min, ETA 9 min
+[1740/3350] 9.7 min, ETA 9 min
+[1760/3350] 9.9 min, ETA 9 min
+[1780/3350] 10.0 min, ETA 9 min
+[1800/3350] 10.1 min, ETA 9 min
+[1820/3350] 10.2 min, ETA 9 min
+[1840/3350] 10.3 min, ETA 8 min
+[1860/3350] 10.4 min, ETA 8 min
+[1880/3350] 10.5 min, ETA 8 min
+[1900/3350] 10.6 min, ETA 8 min
+[1920/3350] 10.7 min, ETA 8 min
+[1940/3350] 10.9 min, ETA 8 min
+[1960/3350] 11.0 min, ETA 8 min
+[1980/3350] 11.1 min, ETA 8 min
+[2000/3350] 11.2 min, ETA 8 min
+[2020/3350] 11.3 min, ETA 7 min
+[2040/3350] 11.5 min, ETA 7 min
+[2060/3350] 11.6 min, ETA 7 min
+[2080/3350] 11.7 min, ETA 7 min
+[2100/3350] 11.8 min, ETA 7 min
+[2120/3350] 11.9 min, ETA 7 min
+[2140/3350] 12.0 min, ETA 7 min
+[2160/3350] 12.1 min, ETA 7 min
+[2180/3350] 12.2 min, ETA 7 min
+[2200/3350] 12.3 min, ETA 6 min
+[2220/3350] 12.4 min, ETA 6 min
+[2240/3350] 12.6 min, ETA 6 min
+[2260/3350] 12.7 min, ETA 6 min
+[2280/3350] 12.8 min, ETA 6 min
+[2300/3350] 12.9 min, ETA 6 min
+[2320/3350] 13.0 min, ETA 6 min
+[2340/3350] 13.1 min, ETA 6 min
+[2360/3350] 13.2 min, ETA 6 min
+[2380/3350] 13.3 min, ETA 5 min
+[2400/3350] 13.4 min, ETA 5 min
+[2420/3350] 13.5 min, ETA 5 min
+[2440/3350] 13.6 min, ETA 5 min
+[2460/3350] 13.8 min, ETA 5 min
+[2480/3350] 13.9 min, ETA 5 min
+[2500/3350] 14.0 min, ETA 5 min
+[2520/3350] 14.1 min, ETA 5 min
+[2540/3350] 14.2 min, ETA 5 min
+[2560/3350] 14.3 min, ETA 4 min
+[2580/3350] 14.4 min, ETA 4 min
+[2600/3350] 14.5 min, ETA 4 min
+[2620/3350] 14.6 min, ETA 4 min
+[2640/3350] 14.7 min, ETA 4 min
+[2660/3350] 14.8 min, ETA 4 min
+[2680/3350] 14.9 min, ETA 4 min
+[2700/3350] 15.1 min, ETA 4 min
+[2720/3350] 15.2 min, ETA 4 min
+[2740/3350] 15.3 min, ETA 3 min
+[2760/3350] 15.4 min, ETA 3 min
+[2780/3350] 15.5 min, ETA 3 min
+[2800/3350] 15.6 min, ETA 3 min
+[2820/3350] 15.7 min, ETA 3 min
+[2840/3350] 15.8 min, ETA 3 min
+[2860/3350] 16.0 min, ETA 3 min
+[2880/3350] 16.1 min, ETA 3 min
+[2900/3350] 16.2 min, ETA 3 min
+[2920/3350] 16.3 min, ETA 2 min
+[2940/3350] 16.4 min, ETA 2 min
+[2960/3350] 16.5 min, ETA 2 min
+[2980/3350] 16.6 min, ETA 2 min
+[3000/3350] 16.7 min, ETA 2 min
+[3020/3350] 16.8 min, ETA 2 min
+[3040/3350] 16.9 min, ETA 2 min
+[3060/3350] 17.0 min, ETA 2 min
+[3080/3350] 17.1 min, ETA 2 min
+[3100/3350] 17.3 min, ETA 1 min
+[3120/3350] 17.4 min, ETA 1 min
+[3140/3350] 17.5 min, ETA 1 min
+[3160/3350] 17.6 min, ETA 1 min
+[3180/3350] 17.7 min, ETA 1 min
+[3200/3350] 17.8 min, ETA 1 min
+[3220/3350] 17.9 min, ETA 1 min
+[3240/3350] 18.0 min, ETA 1 min
+[3260/3350] 18.1 min, ETA 1 min
+[3280/3350] 18.2 min, ETA 0 min
+[3300/3350] 18.3 min, ETA 0 min
+[3320/3350] 18.4 min, ETA 0 min
+[3340/3350] 18.6 min, ETA 0 min
+[3350/3350] 18.6 min, ETA 0 min
+saved results_updown/fig7_map_paper.png
+y=0.1   | erratic     erratic     erratic     1.5,d/erratic 1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.06  | erratic     erratic     erratic     1.5,d/erratic 1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.04  | erratic     erratic     erratic     1.5,d       1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.02  | erratic     erratic     2,d         1.5,d       1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.01  | erratic     erratic     1.5,d/erratic 1.5,d       1,d/1.5,d   1,d         0.5,d       0.5,d       0.5,d       0.5,d       0.5,d/0,d  
+y=0.005 | erratic     1.5,d       1.5,d       1.5,d       1,d         1,d         0.5,d       0.5,d       0.5,d       0.5,d       0.5,d      
+y=0     | 1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d        
+saved results_updown/fig7_profile_grid_paper.png
+saved results_updown/fig7_profile_points_paper.png
+saved results_updown/fig7_map_complex.png
+y=0.1   | erratic     erratic     erratic     1.5,d/2,d   1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.06  | erratic     erratic     erratic     1.5,d/2,d   1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.04  | erratic     erratic     erratic     1.5,d       1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.02  | erratic     erratic     2,d         1.5,d       1.5,d       1,d         0.5,d       0.5,d       0.5,d       0.5,d       0,d/0.5,d  
+y=0.01  | erratic     erratic     1.5,d/2,d   1.5,d       1,d/1.5,d   1,d         0.5,d       0.5,d       0.5,d       0.5,d       0.5,d/0,d  
+y=0.005 | 2,d/erratic 1.5,d       1.5,d       1.5,d       1,d         1,d         0.5,d       0.5,d       0.5,d       0.5,d       0.5,d      
+y=0     | 1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d         1,d        
+saved results_updown/fig7_profile_grid_complex.png
+saved results_updown/fig7_profile_points_complex.png
