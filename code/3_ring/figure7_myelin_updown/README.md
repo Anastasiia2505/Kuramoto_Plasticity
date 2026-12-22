@@ -18,7 +18,16 @@ Results (results_50trials/)
 - sensitivity_vmax5/: 10 trials at eps_v = 0.06 with v_max = 5 (T >= 0.2): rho 0.5 -> {0,d} 10/10, rho 1 -> {0,d} 9, rho 2 -> 8, rho 4 -> 7, rho 10 -> {0,d} 6 / {0,s} 4. So a higher ceiling gives Karimian's red {0,d} region and {0,s} starting at large rho.
 - Every v in a row i is driven by the same A_i, so v_ij is uniform within a row: myelination here changes the global delay scale, not the delay pattern.
 
+Full grid at v_max = 5 (results_vmax5_50trials/, Dec 21)
+- Run: `V_MAX=5 python Ring_figure7_myelin_updown.py results_vmax5_50trials`, then
+  `FULL_ATLAS=1 V_MAX=5 python Ring_figure7_myelin_updown_profiles.py results_vmax5_50trials paper` (and `complex`).
+  Same protocol as results_50trials (N=100, omega ~ N(1, 0.1), 50 trials, paper r2, delay buffer fixed); only v_max = 5 (T >= 0.2).
+- profile_atlas_*.png now covers EVERY map cell (FULL_ATLAS=1); crosses show a runner-up label held by >= 20 % of trials. velocity_map.png uses a log colour scale from V_MIN to V_MAX.
+- Map (paper r2): eps_v = 0 {1,d}; rho = 0 erratic (T ~ 47); rho = 0.14 {0.5,d} (T 2.5); red {0,d} fills rho 0.5-2 at all eps_v and rho up to 10 at eps_v <= 0.02; blue {0,s} majority in the upper-right wedge (rho >= 3-5 and eps_v >= 0.04-0.10), always with {0,d} secondary.
+- {0,s} share grows with rho and eps_v: 0/50 at rho 0.5, 8/50 at rho 1, up to 32/50 at (10, 0.10); at eps_v = 0.01 at most 13/50.
+- Caveat from the profiles: the {0,s} trials are mostly lopsided two-cluster states (minority cluster at pi holds 5-25 % of oscillators, median 16 %); only 9 of 828 are a single cluster. {0,d} trials are near-balanced (minority median 40 %). So {0,s} here is "one big cluster plus a small anti-phase cluster", passing the r1 threshold.
+
 ## Where things are in this repo
 - Code (this folder): `Ring_figure7_myelin_updown.py`, `Ring_figure7_myelin_updown_profiles.py`, and `vmax_check.py` (the v_max = 5 sensitivity run; usage `V_MAX=5 python vmax_check.py Ring_figure7_myelin_updown.py <outdir>`).
-- Results: `results/3_ring/figure7_myelin_updown/50trials/` (called `results_50trials/` above) and `results/3_ring/figure7_myelin_updown/sensitivity_vmax5/trials.jsonl`.
+- Results: `results/3_ring/figure7_myelin_updown/50trials/` (called `results_50trials/` above), `results/3_ring/figure7_myelin_updown/vmax5_50trials/` (called `results_vmax5_50trials/` above), and `results/3_ring/figure7_myelin_updown/sensitivity_vmax5/trials.jsonl`.
 - `../figure7/results_50trials/` above refers to `results/3_ring/karimian_figure7/50trials/` here.
