@@ -1,0 +1,23 @@
+{
+ "0.1": {
+  "v of shortcuts with K > 0": 0.535,
+  "v of shortcuts with K < 0": 0.1,
+  "length, K > 0": 0.269,
+  "length, K < 0": 0.286,
+  "share of in-phase connected pairs with K < 0": 0.024
+ },
+ "0.3": {
+  "v of shortcuts with K > 0": 0.553,
+  "v of shortcuts with K < 0": 0.1,
+  "length, K > 0": 0.273,
+  "length, K < 0": 0.282,
+  "share of in-phase connected pairs with K < 0": 0.089
+ },
+ "1": {
+  "v of shortcuts with K > 0": 0.573,
+  "v of shortcuts with K < 0": 0.1,
+  "length, K > 0": 0.274,
+  "length, K < 0": 0.283,
+  "share of in-phase connected pairs with K < 0": 0.381
+ }
+}
