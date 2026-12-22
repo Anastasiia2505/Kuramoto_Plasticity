@@ -1,0 +1,493 @@
+{
+ "1,d": {
+  "matrices": 29,
+  "v_mean": {
+   "median": 0.20727,
+   "min": 0.1,
+   "max": 0.30613
+  },
+  "v_min": {
+   "median": 0.20247,
+   "min": 0.1,
+   "max": 0.26969
+  },
+  "v_max": {
+   "median": 0.21668,
+   "min": 0.1,
+   "max": 0.33285
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.0058,
+   "min": 0.0,
+   "max": 0.0175
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.20725,
+   "min": 0.1,
+   "max": 0.30631
+  },
+  "v_cross_cluster": {
+   "median": 0.20729,
+   "min": 0.1,
+   "max": 0.30596
+  },
+  "D_same_cluster": {
+   "median": -0.0015,
+   "min": -0.01274,
+   "max": 0.06055
+  },
+  "D_cross_cluster": {
+   "median": 0.01778,
+   "min": -0.00991,
+   "max": 0.04203
+  },
+  "D_abs": {
+   "median": 0.6329,
+   "min": 0.62502,
+   "max": 0.6353
+  },
+  "D_stripes": {
+   "2": 29
+  },
+  "K_stripes": {
+   "2": 29
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.43964,
+   "min": 0.14231,
+   "max": 0.58287
+  },
+  "corr_K_D": {
+   "median": 0.09966,
+   "min": -0.07362,
+   "max": 0.49992
+  }
+ },
+ "1,s": {
+  "matrices": 26,
+  "v_mean": {
+   "median": 0.24581,
+   "min": 0.14,
+   "max": 0.31149
+  },
+  "v_min": {
+   "median": 0.21281,
+   "min": 0.13069,
+   "max": 0.26539
+  },
+  "v_max": {
+   "median": 0.25141,
+   "min": 0.14,
+   "max": 0.38551
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00275,
+   "min": 0.0,
+   "max": 0.04894
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.24573,
+   "min": 0.14,
+   "max": 0.31262
+  },
+  "v_cross_cluster": {
+   "median": 0.2451,
+   "min": 0.14,
+   "max": 0.30848
+  },
+  "D_same_cluster": {
+   "median": -0.01258,
+   "min": -0.01527,
+   "max": 0.15124
+  },
+  "D_cross_cluster": {
+   "median": 0.00246,
+   "min": -0.09123,
+   "max": 0.00731
+  },
+  "D_abs": {
+   "median": 0.63297,
+   "min": 0.63259,
+   "max": 0.64362
+  },
+  "D_stripes": {
+   "1": 2,
+   "2": 24
+  },
+  "K_stripes": {
+   "0": 3,
+   "2": 23
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.3827,
+   "min": 0.05851,
+   "max": 0.53361
+  },
+  "corr_K_D": {
+   "median": 0.22517,
+   "min": -0.04985,
+   "max": 0.58994
+  }
+ },
+ "1.5,d": {
+  "matrices": 40,
+  "v_mean": {
+   "median": 0.10157,
+   "min": 0.1,
+   "max": 0.13633
+  },
+  "v_min": {
+   "median": 0.10024,
+   "min": 0.1,
+   "max": 0.13337
+  },
+  "v_max": {
+   "median": 0.10176,
+   "min": 0.1,
+   "max": 0.13916
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00011,
+   "min": 0.0,
+   "max": 0.00309
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.10157,
+   "min": 0.1,
+   "max": 0.13633
+  },
+  "v_cross_cluster": {
+   "median": 0.10157,
+   "min": 0.1,
+   "max": 0.13632
+  },
+  "D_same_cluster": {
+   "median": 0.03394,
+   "min": 0.02616,
+   "max": 0.03486
+  },
+  "D_cross_cluster": {
+   "median": -0.03848,
+   "min": -0.04502,
+   "max": -0.03532
+  },
+  "D_abs": {
+   "median": 0.6329,
+   "min": 0.62949,
+   "max": 0.63291
+  },
+  "D_stripes": {
+   "3": 40
+  },
+  "K_stripes": {
+   "3": 40
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.67122,
+   "min": 0.65891,
+   "max": 0.67833
+  },
+  "corr_K_D": {
+   "median": -0.24778,
+   "min": -0.25034,
+   "max": -0.23318
+  }
+ },
+ "0.5,d": {
+  "matrices": 70,
+  "v_mean": {
+   "median": 0.47551,
+   "min": 0.22644,
+   "max": 0.96804
+  },
+  "v_min": {
+   "median": 0.43451,
+   "min": 0.12994,
+   "max": 0.8832
+  },
+  "v_max": {
+   "median": 0.48059,
+   "min": 0.27478,
+   "max": 1.036
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.01002,
+   "min": 0.00104,
+   "max": 0.12992
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.4755,
+   "min": 0.22646,
+   "max": 0.96852
+  },
+  "v_cross_cluster": {
+   "median": 0.47552,
+   "min": 0.22643,
+   "max": 0.96758
+  },
+  "D_same_cluster": {
+   "median": 0.40306,
+   "min": 0.29184,
+   "max": 0.58717
+  },
+  "D_cross_cluster": {
+   "median": -0.40131,
+   "min": -0.58644,
+   "max": -0.28725
+  },
+  "D_abs": {
+   "median": 0.63286,
+   "min": 0.62553,
+   "max": 0.78881
+  },
+  "D_stripes": {
+   "0": 3,
+   "1": 65,
+   "2": 2
+  },
+  "K_stripes": {
+   "0": 7,
+   "1": 63
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.25415
+  },
+  "corr_K_D": {
+   "median": 0.78025,
+   "min": 0.32759,
+   "max": 0.91993
+  }
+ },
+ "0.5,s": {
+  "matrices": 28,
+  "v_mean": {
+   "median": 0.47295,
+   "min": 0.23861,
+   "max": 0.6151
+  },
+  "v_min": {
+   "median": 0.41387,
+   "min": 0.12976,
+   "max": 0.55582
+  },
+  "v_max": {
+   "median": 0.49012,
+   "min": 0.31226,
+   "max": 0.73259
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.01055,
+   "min": 0.00296,
+   "max": 0.09828
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.47286,
+   "min": 0.24196,
+   "max": 0.61317
+  },
+  "v_cross_cluster": {
+   "median": 0.47127,
+   "min": 0.23457,
+   "max": 0.61815
+  },
+  "D_same_cluster": {
+   "median": 0.42122,
+   "min": 0.28107,
+   "max": 0.56345
+  },
+  "D_cross_cluster": {
+   "median": -0.34564,
+   "min": -0.53271,
+   "max": -0.27592
+  },
+  "D_abs": {
+   "median": 0.63225,
+   "min": 0.59546,
+   "max": 0.75834
+  },
+  "D_stripes": {
+   "0": 2,
+   "1": 26
+  },
+  "K_stripes": {
+   "0": 2,
+   "1": 26
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.18338
+  },
+  "corr_K_D": {
+   "median": 0.7679,
+   "min": 0.43678,
+   "max": 0.86292
+  }
+ },
+ "0,d": {
+  "matrices": 52,
+  "v_mean": {
+   "median": 1.95017,
+   "min": 0.4802,
+   "max": 9.8931
+  },
+  "v_min": {
+   "median": 1.93451,
+   "min": 0.23154,
+   "max": 9.88513
+  },
+  "v_max": {
+   "median": 1.95641,
+   "min": 0.58785,
+   "max": 9.89701
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.02091,
+   "min": 0.0026,
+   "max": 0.12226
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 1.95023,
+   "min": 0.48269,
+   "max": 9.89321
+  },
+  "v_cross_cluster": {
+   "median": 1.9501,
+   "min": 0.47767,
+   "max": 9.893
+  },
+  "D_same_cluster": {
+   "median": 0.99988,
+   "min": 0.73342,
+   "max": 0.99989
+  },
+  "D_cross_cluster": {
+   "median": -0.99988,
+   "min": -0.99989,
+   "max": -0.73541
+  },
+  "D_abs": {
+   "median": 0.99988,
+   "min": 0.75746,
+   "max": 0.99989
+  },
+  "D_stripes": {
+   "0": 52
+  },
+  "K_stripes": {
+   "0": 52
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.04671
+  },
+  "corr_K_D": {
+   "median": 0.99997,
+   "min": 0.78159,
+   "max": 1.0
+  }
+ },
+ "0,s": {
+  "matrices": 27,
+  "v_mean": {
+   "median": 4.93952,
+   "min": 0.57941,
+   "max": 9.89337
+  },
+  "v_min": {
+   "median": 4.93296,
+   "min": 0.32562,
+   "max": 9.8857
+  },
+  "v_max": {
+   "median": 4.94443,
+   "min": 0.65363,
+   "max": 9.89705
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00235,
+   "min": 0.00215,
+   "max": 0.12563
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 4.93964,
+   "min": 0.58354,
+   "max": 9.89345
+  },
+  "v_cross_cluster": {
+   "median": 4.93932,
+   "min": 0.57415,
+   "max": 9.89318
+  },
+  "D_same_cluster": {
+   "median": 0.9999,
+   "min": 0.81544,
+   "max": 0.99992
+  },
+  "D_cross_cluster": {
+   "median": -0.99991,
+   "min": -0.99992,
+   "max": -0.76711
+  },
+  "D_abs": {
+   "median": 0.9999,
+   "min": 0.80907,
+   "max": 0.99992
+  },
+  "D_stripes": {
+   "0": 27
+  },
+  "K_stripes": {
+   "0": 26,
+   "1": 1
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.01465
+  },
+  "corr_K_D": {
+   "median": 1.0,
+   "min": 0.86984,
+   "max": 1.0
+  }
+ }
+}
