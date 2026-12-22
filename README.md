@@ -23,6 +23,9 @@ code/                         Python scripts (numpy + matplotlib)
     figure8_pairwise/         Karimian et al. Figure 8 (K_ij matrices), pairwise Hebbian velocity rule
     figure8_glial/            Figure 8 matrices with the glial velocity rule
     figure8_myelin_updown/    Figure 8 matrices with the myelination/demyelination rule
+    figure9_10_pairwise/      Karimian et al. Figures 9 and 10 (v_ij and D_ij matrices), pairwise Hebbian velocity rule
+    figure9_10_glial/         Figures 9 and 10 with the glial velocity rule
+    figure9_10_myelin_updown/ Figures 9 and 10 with the myelination/demyelination rule
 
 results/                      figures (.png) and saved data (.npz/.json), same structure as code/
 ```

@@ -1,0 +1,491 @@
+{
+ "1,s": {
+  "matrices": 18,
+  "v_mean": {
+   "median": 0.20756,
+   "min": 0.14,
+   "max": 0.27788
+  },
+  "v_min": {
+   "median": 0.20358,
+   "min": 0.12802,
+   "max": 0.24737
+  },
+  "v_max": {
+   "median": 0.21108,
+   "min": 0.14,
+   "max": 0.3069
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00197,
+   "min": 0.0,
+   "max": 0.04214
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.2075,
+   "min": 0.14,
+   "max": 0.27828
+  },
+  "v_cross_cluster": {
+   "median": 0.20769,
+   "min": 0.14,
+   "max": 0.27722
+  },
+  "D_same_cluster": {
+   "median": -0.01418,
+   "min": -0.01533,
+   "max": 0.01318
+  },
+  "D_cross_cluster": {
+   "median": 0.00267,
+   "min": -0.04076,
+   "max": 0.02149
+  },
+  "D_abs": {
+   "median": 0.63303,
+   "min": 0.63281,
+   "max": 0.64711
+  },
+  "D_stripes": {
+   "2": 18
+  },
+  "K_stripes": {
+   "0": 1,
+   "1": 1,
+   "2": 16
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.43805,
+   "min": 0.26512,
+   "max": 0.5312
+  },
+  "corr_K_D": {
+   "median": 0.10464,
+   "min": -0.04833,
+   "max": 0.37307
+  }
+ },
+ "1,d": {
+  "matrices": 27,
+  "v_mean": {
+   "median": 0.20745,
+   "min": 0.10004,
+   "max": 0.31036
+  },
+  "v_min": {
+   "median": 0.20175,
+   "min": 0.1,
+   "max": 0.28103
+  },
+  "v_max": {
+   "median": 0.21289,
+   "min": 0.10092,
+   "max": 0.34088
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00571,
+   "min": 0.0,
+   "max": 0.04208
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.20745,
+   "min": 0.10005,
+   "max": 0.31047
+  },
+  "v_cross_cluster": {
+   "median": 0.20747,
+   "min": 0.10003,
+   "max": 0.31023
+  },
+  "D_same_cluster": {
+   "median": -3e-05,
+   "min": -0.01563,
+   "max": 0.06165
+  },
+  "D_cross_cluster": {
+   "median": 0.01982,
+   "min": -0.01238,
+   "max": 0.04981
+  },
+  "D_abs": {
+   "median": 0.63293,
+   "min": 0.63094,
+   "max": 0.64356
+  },
+  "D_stripes": {
+   "2": 27
+  },
+  "K_stripes": {
+   "0": 1,
+   "1": 1,
+   "2": 25
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.43776,
+   "min": 0.15112,
+   "max": 0.58398
+  },
+  "corr_K_D": {
+   "median": 0.10246,
+   "min": -0.06887,
+   "max": 0.48121
+  }
+ },
+ "1.5,d": {
+  "matrices": 40,
+  "v_mean": {
+   "median": 0.10153,
+   "min": 0.1,
+   "max": 0.13629
+  },
+  "v_min": {
+   "median": 0.10037,
+   "min": 0.1,
+   "max": 0.13251
+  },
+  "v_max": {
+   "median": 0.10182,
+   "min": 0.1,
+   "max": 0.14554
+  },
+  "v_between_axon_groups_sd": {
+   "median": 9e-05,
+   "min": 0.0,
+   "max": 0.00689
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.10153,
+   "min": 0.1,
+   "max": 0.13631
+  },
+  "v_cross_cluster": {
+   "median": 0.10153,
+   "min": 0.1,
+   "max": 0.13627
+  },
+  "D_same_cluster": {
+   "median": 0.03367,
+   "min": 0.02679,
+   "max": 0.04194
+  },
+  "D_cross_cluster": {
+   "median": -0.0388,
+   "min": -0.04502,
+   "max": -0.03712
+  },
+  "D_abs": {
+   "median": 0.6329,
+   "min": 0.63102,
+   "max": 0.63297
+  },
+  "D_stripes": {
+   "3": 40
+  },
+  "K_stripes": {
+   "3": 40
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.67115,
+   "min": 0.66076,
+   "max": 0.67934
+  },
+  "corr_K_D": {
+   "median": -0.24778,
+   "min": -0.25041,
+   "max": -0.22893
+  }
+ },
+ "0.5,d": {
+  "matrices": 65,
+  "v_mean": {
+   "median": 0.47576,
+   "min": 0.24204,
+   "max": 0.6255
+  },
+  "v_min": {
+   "median": 0.421,
+   "min": 0.12836,
+   "max": 0.59422
+  },
+  "v_max": {
+   "median": 0.48278,
+   "min": 0.3018,
+   "max": 0.68922
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.01458,
+   "min": 0.00176,
+   "max": 0.10277
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.47576,
+   "min": 0.24245,
+   "max": 0.62617
+  },
+  "v_cross_cluster": {
+   "median": 0.47576,
+   "min": 0.2416,
+   "max": 0.62476
+  },
+  "D_same_cluster": {
+   "median": 0.4099,
+   "min": 0.24978,
+   "max": 0.5006
+  },
+  "D_cross_cluster": {
+   "median": -0.40289,
+   "min": -0.46813,
+   "max": -0.25774
+  },
+  "D_abs": {
+   "median": 0.63282,
+   "min": 0.59979,
+   "max": 0.70871
+  },
+  "D_stripes": {
+   "1": 63,
+   "2": 2
+  },
+  "K_stripes": {
+   "0": 5,
+   "1": 60
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.29971
+  },
+  "corr_K_D": {
+   "median": 0.78088,
+   "min": 0.36183,
+   "max": 0.84413
+  }
+ },
+ "0,d": {
+  "matrices": 44,
+  "v_mean": {
+   "median": 1.95856,
+   "min": 0.5351,
+   "max": 9.89311
+  },
+  "v_min": {
+   "median": 1.95252,
+   "min": 0.19871,
+   "max": 9.8819
+  },
+  "v_max": {
+   "median": 1.96391,
+   "min": 0.70284,
+   "max": 9.89687
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00793,
+   "min": 0.00252,
+   "max": 0.1135
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 1.95858,
+   "min": 0.53342,
+   "max": 9.89313
+  },
+  "v_cross_cluster": {
+   "median": 1.95854,
+   "min": 0.53675,
+   "max": 9.89309
+  },
+  "D_same_cluster": {
+   "median": 0.99988,
+   "min": 0.91512,
+   "max": 0.99989
+  },
+  "D_cross_cluster": {
+   "median": -0.99988,
+   "min": -0.99989,
+   "max": -0.91436
+  },
+  "D_abs": {
+   "median": 0.99988,
+   "min": 0.91491,
+   "max": 0.99989
+  },
+  "D_stripes": {
+   "0": 44
+  },
+  "K_stripes": {
+   "0": 44
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.05869
+  },
+  "corr_K_D": {
+   "median": 0.99997,
+   "min": 0.80093,
+   "max": 1.0
+  }
+ },
+ "0.5,s": {
+  "matrices": 21,
+  "v_mean": {
+   "median": 0.5279,
+   "min": 0.41931,
+   "max": 0.62591
+  },
+  "v_min": {
+   "median": 0.51505,
+   "min": 0.36532,
+   "max": 0.5989
+  },
+  "v_max": {
+   "median": 0.53629,
+   "min": 0.42598,
+   "max": 0.70083
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00443,
+   "min": 0.002,
+   "max": 0.05669
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 0.52794,
+   "min": 0.41947,
+   "max": 0.62572
+  },
+  "v_cross_cluster": {
+   "median": 0.52782,
+   "min": 0.41903,
+   "max": 0.62622
+  },
+  "D_same_cluster": {
+   "median": 0.41143,
+   "min": 0.38021,
+   "max": 0.54712
+  },
+  "D_cross_cluster": {
+   "median": -0.39078,
+   "min": -0.5,
+   "max": -0.33819
+  },
+  "D_abs": {
+   "median": 0.63294,
+   "min": 0.63281,
+   "max": 0.65764
+  },
+  "D_stripes": {
+   "1": 21
+  },
+  "K_stripes": {
+   "1": 21
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.00144
+  },
+  "corr_K_D": {
+   "median": 0.8022,
+   "min": 0.74276,
+   "max": 0.84124
+  }
+ },
+ "0,s": {
+  "matrices": 16,
+  "v_mean": {
+   "median": 9.68487,
+   "min": 4.93023,
+   "max": 9.89311
+  },
+  "v_min": {
+   "median": 9.59403,
+   "min": 4.89183,
+   "max": 9.88513
+  },
+  "v_max": {
+   "median": 9.711,
+   "min": 4.93639,
+   "max": 9.89703
+  },
+  "v_between_axon_groups_sd": {
+   "median": 0.00279,
+   "min": 0.00262,
+   "max": 0.03778
+  },
+  "v_within_axon_group_sd": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "v_same_cluster": {
+   "median": 9.68818,
+   "min": 4.93038,
+   "max": 9.8933
+  },
+  "v_cross_cluster": {
+   "median": 9.67881,
+   "min": 4.92997,
+   "max": 9.89262
+  },
+  "D_same_cluster": {
+   "median": 0.99989,
+   "min": 0.99988,
+   "max": 0.99992
+  },
+  "D_cross_cluster": {
+   "median": -0.99989,
+   "min": -0.99991,
+   "max": -0.99987
+  },
+  "D_abs": {
+   "median": 0.99988,
+   "min": 0.99988,
+   "max": 0.99992
+  },
+  "D_stripes": {
+   "0": 16
+  },
+  "K_stripes": {
+   "0": 16
+  },
+  "sign_mismatch_K_D": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "corr_K_D": {
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0
+  }
+ }
+}
