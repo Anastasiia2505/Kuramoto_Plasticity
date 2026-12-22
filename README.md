@@ -15,6 +15,7 @@ code/                         Python scripts (numpy + matplotlib)
   3_ring/                     oscillators on a ring, distance-dependent delays
     simulations/              single ring runs and real-time visualisations
     sweeps/                   K / v phase diagrams on the ring
+    small_world/              Watts-Strogatz networks on the ring with the three velocity rules
     velocity_plasticity_pairwise/       pairwise Hebbian velocity rule (Karimian)
     velocity_plasticity_glial_myelin/   glial source-axon rule and myelination/demyelination split
     karimian_figure1/         Karimian et al. Figure 1 replication
