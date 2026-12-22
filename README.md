@@ -20,6 +20,9 @@ code/                         Python scripts (numpy + matplotlib)
     karimian_figure1/         Karimian et al. Figure 1 replication
     karimian_figure7/         Karimian et al. Figure 7 replication, state classification, profiles
     figure7_myelin/           Figure 7 protocol with glial and myelination/demyelination velocity rules
+    figure8_pairwise/         Karimian et al. Figure 8 (K_ij matrices), pairwise Hebbian velocity rule
+    figure8_glial/            Figure 8 matrices with the glial velocity rule
+    figure8_myelin_updown/    Figure 8 matrices with the myelination/demyelination rule
 
 results/                      figures (.png) and saved data (.npz/.json), same structure as code/
 ```
