@@ -1,0 +1,448 @@
+{
+ "note": "medians over all trials with the label, all cells pooled; stripes = {state: {number of weak stripes: number of stored matrices}}",
+ "stripes": {
+  "1,d": {
+   "2": 19,
+   "3": 1
+  },
+  "1,s": {
+   "1": 9,
+   "2": 18,
+   "3": 1,
+   "6": 4,
+   "8": 1
+  },
+  "1.5,d": {
+   "3": 11,
+   "4": 1,
+   "5": 1,
+   "7": 3
+  },
+  "1.5,s": {
+   "0": 3,
+   "2": 3,
+   "5": 1
+  },
+  "erratic": {
+   "0": 12,
+   "1": 3,
+   "4": 4,
+   "5": 2,
+   "6": 3
+  },
+  "2,s": {
+   "0": 6,
+   "1": 3,
+   "5": 1
+  },
+  "2,d": {
+   "3": 1,
+   "4": 4
+  },
+  "0.5,d": {
+   "1": 66,
+   "2": 4
+  },
+  "0.5,s": {
+   "1": 32
+  },
+  "0,d": {
+   "0": 84,
+   "1": 15
+  },
+  "0,s": {
+   "0": 75,
+   "1": 4
+  }
+ },
+ "0.5": {
+  "0.5,d": {
+   "n": 2045,
+   "K_mean": 0.019,
+   "K_abs": 0.797,
+   "frac_pos": 0.421,
+   "frac_neg": 0.4,
+   "frac_weak": 0.106,
+   "asym": 0.918,
+   "minority": 44.0,
+   "K_within": 0.37,
+   "K_between": -0.344
+  },
+  "erratic": {
+   "n": 500,
+   "K_mean": -0.0,
+   "K_abs": 0.736,
+   "frac_pos": 0.395,
+   "frac_neg": 0.395,
+   "frac_weak": 0.115,
+   "asym": 0.891,
+   "minority": 47.0,
+   "K_within": -0.005,
+   "K_between": 0.005
+  },
+  "1,d": {
+   "n": 408,
+   "K_mean": 0.026,
+   "K_abs": 0.776,
+   "frac_pos": 0.426,
+   "frac_neg": 0.394,
+   "frac_weak": 0.107,
+   "asym": 1.051,
+   "minority": 46.0,
+   "K_within": 0.066,
+   "K_between": -0.001
+  },
+  "1.5,d": {
+   "n": 271,
+   "K_mean": 0.017,
+   "K_abs": 0.767,
+   "frac_pos": 0.418,
+   "frac_neg": 0.4,
+   "frac_weak": 0.104,
+   "asym": 0.88,
+   "minority": 47.0,
+   "K_within": -0.086,
+   "K_between": 0.12
+  },
+  "1,s": {
+   "n": 59,
+   "K_mean": 0.121,
+   "K_abs": 0.776,
+   "frac_pos": 0.472,
+   "frac_neg": 0.338,
+   "frac_weak": 0.107,
+   "asym": 0.982,
+   "minority": 46.0,
+   "K_within": 0.174,
+   "K_between": 0.068
+  },
+  "2,d": {
+   "n": 29,
+   "K_mean": 0.008,
+   "K_abs": 0.715,
+   "frac_pos": 0.388,
+   "frac_neg": 0.381,
+   "frac_weak": 0.126,
+   "asym": 0.869,
+   "minority": 46.0,
+   "K_within": 0.033,
+   "K_between": -0.012
+  },
+  "0.5,s": {
+   "n": 26,
+   "K_mean": 0.114,
+   "K_abs": 0.793,
+   "frac_pos": 0.469,
+   "frac_neg": 0.349,
+   "frac_weak": 0.107,
+   "asym": 0.902,
+   "minority": 33.0,
+   "K_within": 0.44,
+   "K_between": -0.268
+  },
+  "2,s": {
+   "n": 4,
+   "K_mean": -0.004,
+   "K_abs": 0.738,
+   "frac_pos": 0.397,
+   "frac_neg": 0.4,
+   "frac_weak": 0.11,
+   "asym": 0.866,
+   "minority": 46.5,
+   "K_within": -0.017,
+   "K_between": 0.002
+  },
+  "0,d": {
+   "n": 4,
+   "K_mean": 0.025,
+   "K_abs": 0.904,
+   "frac_pos": 0.51,
+   "frac_neg": 0.49,
+   "frac_weak": 0.0,
+   "asym": 0.012,
+   "minority": 41.5,
+   "K_within": 0.908,
+   "K_between": -0.899
+  },
+  "1.5,s": {
+   "n": 3,
+   "K_mean": 0.017,
+   "K_abs": 0.718,
+   "frac_pos": 0.384,
+   "frac_neg": 0.391,
+   "frac_weak": 0.124,
+   "asym": 0.866,
+   "minority": 46.0,
+   "K_within": -0.001,
+   "K_between": 0.013
+  },
+  "0,s": {
+   "n": 1,
+   "K_mean": 0.342,
+   "K_abs": 0.904,
+   "frac_pos": 0.689,
+   "frac_neg": 0.311,
+   "frac_weak": 0.0,
+   "asym": 0.011,
+   "minority": 19.0,
+   "K_within": 0.904,
+   "K_between": -0.905
+  }
+ },
+ "1": {
+  "0,d": {
+   "n": 1734,
+   "K_mean": 0.002,
+   "K_abs": 0.963,
+   "frac_pos": 0.5,
+   "frac_neg": 0.5,
+   "frac_weak": 0.0,
+   "asym": 0.006,
+   "minority": 45.0,
+   "K_within": 0.964,
+   "K_between": -0.963
+  },
+  "0.5,d": {
+   "n": 648,
+   "K_mean": 0.015,
+   "K_abs": 0.788,
+   "frac_pos": 0.415,
+   "frac_neg": 0.395,
+   "frac_weak": 0.109,
+   "asym": 0.883,
+   "minority": 44.0,
+   "K_within": 0.383,
+   "K_between": -0.36
+  },
+  "erratic": {
+   "n": 279,
+   "K_mean": -0.0,
+   "K_abs": 0.689,
+   "frac_pos": 0.37,
+   "frac_neg": 0.373,
+   "frac_weak": 0.145,
+   "asym": 0.845,
+   "minority": 47.0,
+   "K_within": -0.017,
+   "K_between": 0.017
+  },
+  "1.5,d": {
+   "n": 278,
+   "K_mean": 0.018,
+   "K_abs": 0.809,
+   "frac_pos": 0.426,
+   "frac_neg": 0.404,
+   "frac_weak": 0.098,
+   "asym": 0.993,
+   "minority": 47.0,
+   "K_within": -0.104,
+   "K_between": 0.143
+  },
+  "1,d": {
+   "n": 242,
+   "K_mean": 0.025,
+   "K_abs": 0.734,
+   "frac_pos": 0.422,
+   "frac_neg": 0.389,
+   "frac_weak": 0.112,
+   "asym": 1.026,
+   "minority": 46.0,
+   "K_within": 0.126,
+   "K_between": -0.069
+  },
+  "0,s": {
+   "n": 104,
+   "K_mean": 0.376,
+   "K_abs": 0.967,
+   "frac_pos": 0.695,
+   "frac_neg": 0.305,
+   "frac_weak": 0.0,
+   "asym": 0.006,
+   "minority": 18.5,
+   "K_within": 0.967,
+   "K_between": -0.966
+  },
+  "1,s": {
+   "n": 36,
+   "K_mean": 0.109,
+   "K_abs": 0.733,
+   "frac_pos": 0.464,
+   "frac_neg": 0.339,
+   "frac_weak": 0.113,
+   "asym": 1.026,
+   "minority": 45.5,
+   "K_within": 0.212,
+   "K_between": 0.012
+  },
+  "2,d": {
+   "n": 19,
+   "K_mean": 0.013,
+   "K_abs": 0.759,
+   "frac_pos": 0.42,
+   "frac_neg": 0.401,
+   "frac_weak": 0.102,
+   "asym": 0.972,
+   "minority": 47.0,
+   "K_within": -0.032,
+   "K_between": 0.062
+  },
+  "0.5,s": {
+   "n": 5,
+   "K_mean": 0.093,
+   "K_abs": 0.789,
+   "frac_pos": 0.455,
+   "frac_neg": 0.354,
+   "frac_weak": 0.11,
+   "asym": 0.884,
+   "minority": 42.0,
+   "K_within": 0.465,
+   "K_between": -0.266
+  },
+  "2,s": {
+   "n": 3,
+   "K_mean": -0.005,
+   "K_abs": 0.728,
+   "frac_pos": 0.392,
+   "frac_neg": 0.395,
+   "frac_weak": 0.113,
+   "asym": 0.85,
+   "minority": 48.0,
+   "K_within": -0.022,
+   "K_between": 0.011
+  },
+  "1.5,s": {
+   "n": 2,
+   "K_mean": 0.012,
+   "K_abs": 0.67,
+   "frac_pos": 0.37,
+   "frac_neg": 0.356,
+   "frac_weak": 0.155,
+   "asym": 0.823,
+   "minority": 44.5,
+   "K_within": -0.014,
+   "K_between": 0.037
+  }
+ },
+ "5": {
+  "0,d": {
+   "n": 1930,
+   "K_mean": 0.027,
+   "K_abs": 0.997,
+   "frac_pos": 0.511,
+   "frac_neg": 0.487,
+   "frac_weak": 0.0,
+   "asym": 0.001,
+   "minority": 40.5,
+   "K_within": 0.997,
+   "K_between": -0.997
+  },
+  "0,s": {
+   "n": 770,
+   "K_mean": 0.456,
+   "K_abs": 0.998,
+   "frac_pos": 0.728,
+   "frac_neg": 0.272,
+   "frac_weak": 0.0,
+   "asym": 0.001,
+   "minority": 16.0,
+   "K_within": 0.998,
+   "K_between": -0.998
+  },
+  "0.5,d": {
+   "n": 298,
+   "K_mean": 0.016,
+   "K_abs": 0.779,
+   "frac_pos": 0.415,
+   "frac_neg": 0.398,
+   "frac_weak": 0.111,
+   "asym": 0.845,
+   "minority": 44.0,
+   "K_within": 0.375,
+   "K_between": -0.36
+  },
+  "erratic": {
+   "n": 278,
+   "K_mean": -0.0,
+   "K_abs": 0.689,
+   "frac_pos": 0.37,
+   "frac_neg": 0.373,
+   "frac_weak": 0.145,
+   "asym": 0.845,
+   "minority": 47.0,
+   "K_within": -0.017,
+   "K_between": 0.017
+  },
+  "1,d": {
+   "n": 47,
+   "K_mean": 0.035,
+   "K_abs": 0.818,
+   "frac_pos": 0.438,
+   "frac_neg": 0.401,
+   "frac_weak": 0.096,
+   "asym": 0.969,
+   "minority": 46.0,
+   "K_within": 0.011,
+   "K_between": 0.06
+  },
+  "1,s": {
+   "n": 12,
+   "K_mean": 0.008,
+   "K_abs": 0.617,
+   "frac_pos": 0.331,
+   "frac_neg": 0.321,
+   "frac_weak": 0.193,
+   "asym": 0.792,
+   "minority": 47.0,
+   "K_within": -0.011,
+   "K_between": 0.024
+  },
+  "1.5,d": {
+   "n": 8,
+   "K_mean": 0.004,
+   "K_abs": 0.603,
+   "frac_pos": 0.326,
+   "frac_neg": 0.32,
+   "frac_weak": 0.201,
+   "asym": 0.765,
+   "minority": 48.0,
+   "K_within": 0.038,
+   "K_between": -0.029
+  },
+  "2,s": {
+   "n": 3,
+   "K_mean": -0.005,
+   "K_abs": 0.728,
+   "frac_pos": 0.392,
+   "frac_neg": 0.395,
+   "frac_weak": 0.113,
+   "asym": 0.85,
+   "minority": 48.0,
+   "K_within": -0.022,
+   "K_between": 0.011
+  },
+  "1.5,s": {
+   "n": 2,
+   "K_mean": 0.012,
+   "K_abs": 0.67,
+   "frac_pos": 0.37,
+   "frac_neg": 0.356,
+   "frac_weak": 0.155,
+   "asym": 0.823,
+   "minority": 44.5,
+   "K_within": -0.014,
+   "K_between": 0.037
+  },
+  "0.5,s": {
+   "n": 2,
+   "K_mean": 0.09,
+   "K_abs": 0.776,
+   "frac_pos": 0.453,
+   "frac_neg": 0.36,
+   "frac_weak": 0.107,
+   "asym": 0.881,
+   "minority": 36.0,
+   "K_within": 0.396,
+   "K_between": -0.266
+  }
+ }
+}
