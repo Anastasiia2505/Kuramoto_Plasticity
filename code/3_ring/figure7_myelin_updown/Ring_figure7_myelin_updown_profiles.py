@@ -33,6 +33,11 @@ KEY = "label_complex" if R2_MODE == "complex" else "label_paper"
 
 ATLAS_RHO = [0.0, 0.14, 0.5, 1.0, 2.0, 4.0, 10.0]
 ATLAS_EPS = [0.10, 0.06, 0.02, 0.01]
+if os.environ.get("FULL_ATLAS") == "1":     # every cell of the state map
+    ATLAS_RHO = [0.0, 0.14, 0.5, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 8.0, 10.0]
+    ATLAS_EPS = [0.10, 0.08, 0.06, 0.04, 0.02, 0.01]
+V_MIN = float(os.environ.get("V_MIN", "0.02"))
+V_MAX = float(os.environ.get("V_MAX", "0.5"))
 POINTS = [
     (0.0, 0.00), (0.0, 0.06), (0.14, 0.06), (0.5, 0.06),
     (1.0, 0.06), (2.0, 0.06), (3.0, 0.06), (4.0, 0.06),
@@ -65,6 +70,12 @@ def panel(ax, by, rho, eps, rng, small=False):
     for d in rng.choice(others, size=min(5, len(others)), replace=False):
         ax.plot(x, d["abs_dphi"], ".", ms=1.8, color="0.75")
     ax.plot(x, rep["abs_dphi"], ".", ms=3.5, color=COLORS.get(maj, "#000"))
+    # minority state held by >= 20 % of trials: overlay one of its trials too
+    if len(cnt) > 1:
+        sec, nsec = cnt.most_common(2)[1]
+        if nsec >= 0.2 * len(ts):
+            alt = next(d for d in ts if d[KEY] == sec)
+            ax.plot(x, alt["abs_dphi"], "x", ms=2.2, mew=0.6, color=COLORS.get(sec, "#000"))
     ax.set_ylim(-0.15, np.pi + 0.15)
     ax.set_yticks([0, np.pi / 2, np.pi], ["0", "π/2", "π"], fontsize=6)
     ax.tick_params(axis="x", labelsize=6)
@@ -87,7 +98,8 @@ def atlas(by):
         ax.axis("off")
     fig.text(0.2, 0.1, "bottom row: ε_v = 0 (v frozen at v0 = 0.14, identical for every ρ)\n"
                      "x axis in each panel: oscillator index i;  y: |Δφ₁,ᵢ| averaged over the last 100 steps\n"
-                     "colored dots: representative trial with the majority label; gray: 5 other seeds",
+                     "colored dots: representative trial with the majority label; gray: 5 other seeds;\n"
+                     "colored crosses: one trial of the runner-up label when it holds >= 20 % of trials",
              fontsize=9, va="center")
     for r, e in enumerate(ATLAS_EPS):
         axes[r, 0].set_ylabel(f"ε_v={e}\n|Δφ₁,ᵢ|", fontsize=8)
@@ -129,18 +141,20 @@ def velocity_map(by):
         else:
             V[epss.index(e), rhos.index(a)] = np.mean([d["v_mean"] for d in ts])
     fig, ax = plt.subplots(figsize=(8, 4.8))
-    im = ax.imshow(V, origin="lower", cmap="viridis", aspect="auto", vmin=0.02, vmax=0.5)
+    from matplotlib.colors import LogNorm
+    im = ax.imshow(V, origin="lower", cmap="viridis", aspect="auto",
+                   norm=LogNorm(vmin=V_MIN, vmax=V_MAX))
     for i in range(V.shape[0]):
         for j in range(V.shape[1]):
             if np.isfinite(V[i, j]):
                 ax.text(j, i, f"{1 / V[i, j]:.1f}", ha="center", va="center", fontsize=7,
-                        color="w" if V[i, j] < 0.3 else "k")
+                        color="w" if V[i, j] < (V_MIN * V_MAX) ** 0.5 else "k")
     ax.set_xticks(range(len(rhos)), [str(r) for r in rhos])
     ax.set_yticks(range(len(epss)), [f"{e:.2f}" for e in epss])
     ax.set_xlabel("ρ = ε_up/ε_down")
     ax.set_ylabel("ε_v = ε_down")
     plt.colorbar(im, ax=ax, label="mean final v (L = 1 units)")
-    ax.set_title("Final mean conduction speed; numbers = transit time T = L/v "
+    ax.set_title(f"Final mean conduction speed (v in [{V_MIN}, {V_MAX}]); numbers = transit time T = L/v "
                  "(Karimian v0 = 0.14, T ≈ 7)", fontsize=9)
     plt.tight_layout()
     out = os.path.join(OUTDIR, "velocity_map.png")
