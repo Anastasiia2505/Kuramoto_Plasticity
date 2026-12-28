@@ -90,44 +90,48 @@ def connected(A):
     return len(seen) == len(A)
 
 
-def graph(k, p, seed):
+def graph(k, p, seed, near=0.0):
     """Adjacency from topology.py plus the edge lengths of variant T. The graph has its own random stream, so changing
-    p, the rule or the variant never changes omega or theta(0). Redrawn until connected."""
+    p, the rule or the variant never changes omega or theta(0). Redrawn until connected.
+    near > 0: a rewired edge picks its new end with probability ~ (ring distance)^-near instead of uniformly
+    (shortcuts favour nearby oscillators, Kleinberg 2000); near = 0 is the Watts-Strogatz graph."""
     if k == N - 1:
         return np.ones((N, N), np.uint8) - np.eye(N, dtype=np.uint8), RING.copy()
     for attempt in range(100):
-        A = watts_strogatz(N, k, p, np.random.default_rng([seed, 1, attempt]))
-        if connected(A):
-            break
-    else:
-        raise RuntimeError("no connected graph")
-    # replay the same random draws, moving the length along with each edge
-    rng, B, D = np.random.default_rng([seed, 1, attempt]), np.zeros((N, N), np.uint8), np.zeros((N, N))
-    B[(STEPS > 0) & (STEPS <= k // 2)] = 1
-    D[B > 0] = RING[B > 0]
-    for s in range(1, k // 2 + 1):
-        for i in range(N):
-            j = (i + s) % N
-            if B[i, j] and rng.random() < p:
-                free = np.flatnonzero((B[i] == 0) & (np.arange(N) != i))
-                if free.size == 0:
-                    continue
-                new = rng.choice(free)
-                D[i, new] = D[new, i] = D[i, j]
-                D[i, j] = D[j, i] = 0
-                B[i, j] = B[j, i] = 0
-                B[i, new] = B[new, i] = 1
-    assert (A == B).all()
-    return A, D
+        # same random draws as watts_strogatz, but the length moves along with each edge
+        rng, B, D = np.random.default_rng([seed, 1, attempt]), np.zeros((N, N), np.uint8), np.zeros((N, N))
+        B[(STEPS > 0) & (STEPS <= k // 2)] = 1
+        D[B > 0] = RING[B > 0]
+        for s in range(1, k // 2 + 1):
+            for i in range(N):
+                j = (i + s) % N
+                if B[i, j] and rng.random() < p:
+                    free = np.flatnonzero((B[i] == 0) & (np.arange(N) != i))
+                    if free.size == 0:
+                        continue
+                    if near:
+                        w = STEPS[i, free] ** -float(near)
+                        new = rng.choice(free, p=w / w.sum())
+                    else:
+                        new = rng.choice(free)
+                    D[i, new] = D[new, i] = D[i, j]
+                    D[i, j] = D[j, i] = 0
+                    B[i, j] = B[j, i] = 0
+                    B[i, new] = B[new, i] = 1
+        if near == 0:
+            assert (B == watts_strogatz(N, k, p, np.random.default_rng([seed, 1, attempt]))).all()
+        if connected(B):
+            return B, D
+    raise RuntimeError("no connected graph")
 
 
-def simulate(rule, variant, k, p, x, eps_v, seed, t_steps=T_STEPS, dt=DT, norm=None, eps_s=EPS_S):
+def simulate(rule, variant, k, p, x, eps_v, seed, t_steps=T_STEPS, dt=DT, norm=None, eps_s=EPS_S, graph_seed=None, near=0.0):
     """x is alpha_v (pairwise, glial) or rho = eps_up / eps_down (updown).
-    eps_s = 0 keeps every coupling at 1. Returns last-window phases, edge arrays (src, dst, d, K, v) and mean frequencies over the last 20 time units."""
+    eps_s = 0 keeps every coupling at 1. graph_seed fixes the graph while seed changes omega and theta(0). Returns last-window phases, edge arrays (src, dst, d, K, v) and mean frequencies over the last 20 time units."""
     rng = np.random.default_rng(seed)
     omega = rng.normal(OMEGA_MEAN, OMEGA_STD, N)
     theta0 = rng.uniform(0, 2 * np.pi, N)
-    A, DT_len = graph(k, p, seed)
+    A, DT_len = graph(k, p, seed if graph_seed is None else graph_seed, near)
     src, dst = np.nonzero(A)
     ptr = np.concatenate(([0], np.cumsum(A.sum(1).astype(np.int64))))
     d = (RING if variant == "G" else DT_len)[src, dst]

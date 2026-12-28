@@ -64,7 +64,7 @@ R = |mean exp(i theta)|: 1 is full synchrony. Numbers are at eps_v = 0.06, 50 tr
 7. **The pairwise rule does not speed up all shortcuts, it sorts them.** Mean shortcut speed is 0.39 against 0.6 to 0.8 on lattice edges.
    Shortcuts with K > 0 reach 0.53 to 0.57, those with K < 0 stay at the floor 0.10, and the two kinds have the same length. At p = 1, 38 % of connected
    in-phase pairs have negative K, as in all-to-all (41 %). Glial and up/down give shortcuts and lattice edges the same speed.
-   That this sorting is what allows synchrony is an interpretation, not tested separately.
+   That this sorting is what allows synchrony was tested on Dec 28, see "Does sorting the axons cause the pairwise synchrony?" below.
 8. **Learning weakens shortcuts on average** (mean K 0.04 to 0.3 against about 0.7 on lattice edges up to p = 0.1), but by splitting them into K near
    +1 and -1, not by switching them off.
 9. **More neighbours without rewiring also brings the states back.** At k = 40, p = 0, slow axons already give {1.5,d} in 45 to 49 of 50 trials.
@@ -95,3 +95,67 @@ R = |mean exp(i theta)|: 1 is full synchrony. Numbers are at eps_v = 0.06, 50 tr
   and `figure8_myelin_updown/results_sd0.01_vmax1/`.
 - To redraw from the saved trials: `python code/3_ring/small_world/plot_small_world.py`. Checks: `python code/3_ring/small_world/tests.py`
 - The sweeps write raw lines to `results/3_ring/small_world/raw/` (not in the repo); `run_sweeps.py pack` turns them into the saved files.
+- `sorting_test/` below: code here, data in `results/3_ring/small_world/sorting_test/`. The Figure 7 to 9 and nearby-shortcut data are directly in
+  `results/3_ring/small_world/`.
+
+# Figures 7, 8 and 9 for small-world networks (Dec 28, 2026)
+
+`figures7_9_small_world.py` (`run`, then `plot`); k = 10, variant G, eps_v = 0.06, 50 trials (all-to-all matrices rerun with the saved seeds).
+- `figures/fig7_small_world_maps.png`: state maps at p = 0.1, p = 1 and all-to-all, from the saved sweeps. p = 0 and 0.01 are in `state_maps_G.png`.
+- `figures/fig8_9_small_world_pairwise.png`, `_glial.png`, `_updown.png`: K (Figure 8) and v (Figure 9) of the same trial, at the points A, B, C.
+- `figures/fig8_9_vs_distance.png`: share of K < 0 and mean v against ring distance, averaged over 50 graphs.
+- `results/fig8_9_stats.json`: states, R, speeds by sign of K for one fixed graph (`one`) and one graph per trial (`many`).
+
+**One fixed graph.** The matrices use graph seed 5000 for all rules and speeds (chosen before looking), with 50 different omega and theta(0). At p = 0.1
+the most frequent state on this graph is not always the one over 50 graphs (for example fast glial axons: {0,d} 26 of 50 here, {0,s} 20 of 50 over graphs).
+
+**What they show**
+1. The matrices of the lattice part at p = 0.1 look nearly the same for all rules in K: positive blocks along the ring with negative borders. All-to-all stripes cannot be seen,
+   because the band is only 5 neighbours wide on each side.
+2. At p = 1 a raw matrix looks like noise, even where 49 of 50 trials agree on the state. The matrix is not informative there; the distance figure is.
+3. Against distance the pairwise rule keeps its all-to-all structure: with fast axons, speed falls from 0.80 to 0.23 (p = 0.1), 0.64 to 0.28 (p = 1) and 0.72 to 0.25 (all-to-all)
+   from the shortest to the longest edges, and v is 0.58 to 0.86 where K > 0 but 0.10 where K < 0.
+4. Glial and up/down speeds are flat in distance and equal for both signs of K in every network, as in all-to-all.
+
+# Does sorting the axons cause the pairwise synchrony? (Dec 28, 2026)
+
+`sorting_test/`: pairwise rule, alpha_v = 0.9, eps_v = 0.06, variant G, 50 trials. `sw_model.py` there is the same kernel with switches; with none on
+it reproduces the saved R exactly. Median R (trials with R > 0.5):
+
+| Speeds follow | p = 0.3 | p = 1 | mean v at p = 1, K > 0 / K < 0 |
+|---|---|---|---|
+| the axon's own signal (pairwise rule) | 0.59 (35) | 0.67 (44) | 0.59 / 0.10 |
+| the signal of another axon of the same cell (`swapped`) | 0.26 (6) | 0.10 (0) | 0.37 / 0.37 |
+| the mean signal of the cell (`pooled`) | 0.39 (21) | 0.22 (0) | 0.20 / 0.14 |
+| the size of its own signal, no sign (`unsigned`) | 0.32 (12) | 0.12 (0) | 0.58 / 0.56 |
+| own signal, then speeds frozen for as long again (`freeze`) | 0.61 (32) | 0.50 (25) | 0.56 / 0.22 |
+| the same, but frozen speeds exchanged within each cell (`freeze+swap`) | 0.48 (24) | 0.15 (0) | 0.43 / 0.37 |
+
+Swapping keeps the overall speed about the same (0.37 against 0.40 at p = 1) and removes only the match between speed and coupling, and synchrony goes.
+So finding 7's interpretation holds at this speed: the sorting is needed for synchrony, strongly at p = 1 and partly at p = 0.3.
+Not tested: other speeds, p <= 0.1, variant T.
+
+# A second small-world configuration: shortcuts that favour nearby oscillators (Dec 28, 2026)
+
+`run_near_shortcuts.py` (`graphs`, `run`), `plot_near_shortcuts.py`; `results/near_shortcuts.csv.gz`, `near_shortcuts_stats.json`, `figures/near_shortcuts_sync.png`.
+A Watts-Strogatz shortcut lands anywhere with equal probability. Here a rewired edge picks its new end with probability ~ d^-a, d = ring distance
+(Kleinberg 2000), which is closer to real wiring, where long axons are rare. a = 0 is the network above and reproduces its 1350 saved trials exactly.
+Same k = 10, seeds, eps_v = 0.06 and variant G lengths; a = 0, 1, 2, 3 and p = 0.1, 0.3, 1 for all rules and speeds, 50 trials (5,400 in total).
+
+With a = 2 the network stays small-world even at p = 1: clustering 0.44 and path length 0.46 of the lattice values (a = 0: 0.14 and 0.41), mean edge length 0.073 (a = 0: 0.265).
+
+Median R with fast axons at p = 1 (trials with R > 0.5):
+
+| a | pairwise | glial | up/down |
+|---|---|---|---|
+| 0 | 0.67 (44) | 0.10 (0) | 0.18 (2) |
+| 1 | 0.62 (32) | 0.19 (4) | 0.31 (14) |
+| 2 | 0.61 (34) | 0.41 (19) | 0.43 (22) |
+| 3 | 0.52 (28) | 0.46 (19) | 0.50 (26) |
+
+1. The gap between the rules closes as shortcuts get shorter: the two myelin rules gain synchrony and the pairwise rule loses some. So the pairwise advantage depends on long connections.
+2. The pairwise rule still sorts at a = 3 (shortcuts 0.80 where K > 0, 0.10 where K < 0), but fewer shortcuts have K < 0 (22 % against 39 %).
+3. At p = 0.1 the choice of a changes little (median R 0.32 to 0.50 for every rule).
+4. Slow axons lose the clear {1.5,d} wave at p = 1: 48 of 50 trials at a = 0, 28 at a = 2 (pairwise, alpha_v = 0). It needs long delays.
+
+The spread between trials is wide for a >= 2 (middle half of R about 0.2 to 0.65), so differences of 0.1 between rules there should not be read as real.
