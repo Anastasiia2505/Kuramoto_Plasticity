@@ -27,6 +27,8 @@ code/                         Python scripts (numpy + matplotlib)
     figure9_10_pairwise/      Karimian et al. Figures 9 and 10 (v_ij and D_ij matrices), pairwise Hebbian velocity rule
     figure9_10_glial/         Figures 9 and 10 with the glial velocity rule
     figure9_10_myelin_updown/ Figures 9 and 10 with the myelination/demyelination rule
+    recall_store_cue/         store a group, cue part of it: recall under each velocity rule, all-to-all; two overlapping groups
+    recall_sparse/            the same recall test on small-world and modular networks, plus ring pictures and animations
 
 results/                      figures (.png) and saved data (.npz/.json), same structure as code/
 ```
