@@ -1,0 +1,134 @@
+{
+ "0": {
+  "locking_A": [
+   0.347,
+   0.293,
+   0.401
+  ],
+  "locking_B": [
+   0.055,
+   0.014,
+   0.149
+  ],
+  "selectivity": [
+   0.293,
+   0.179,
+   0.36
+  ],
+  "selectivity_minus_pairwise": [
+   -0.011,
+   -0.141,
+   0.086
+  ],
+  "lag_A": -0.38,
+  "speed_into_A_shared_B": [
+   0.243,
+   null,
+   0.258
+  ],
+  "updown_selectivity_minus_pairwise": [
+   -0.031,
+   -0.154,
+   0.07
+  ]
+ },
+ "6": {
+  "locking_A": [
+   0.397,
+   0.341,
+   0.456
+  ],
+  "locking_B": [
+   0.09,
+   0.028,
+   0.172
+  ],
+  "selectivity": [
+   0.307,
+   0.196,
+   0.399
+  ],
+  "selectivity_minus_pairwise": [
+   0.044,
+   -0.047,
+   0.134
+  ],
+  "lag_A": -0.37,
+  "speed_into_A_shared_B": [
+   0.23,
+   0.343,
+   0.241
+  ],
+  "updown_selectivity_minus_pairwise": [
+   0.03,
+   -0.064,
+   0.13
+  ]
+ },
+ "12": {
+  "locking_A": [
+   0.436,
+   0.374,
+   0.497
+  ],
+  "locking_B": [
+   0.13,
+   0.048,
+   0.226
+  ],
+  "selectivity": [
+   0.306,
+   0.2,
+   0.401
+  ],
+  "selectivity_minus_pairwise": [
+   0.087,
+   -0.001,
+   0.17
+  ],
+  "lag_A": -0.34,
+  "speed_into_A_shared_B": [
+   0.228,
+   0.428,
+   0.238
+  ],
+  "updown_selectivity_minus_pairwise": [
+   0.075,
+   -0.02,
+   0.162
+  ]
+ },
+ "15": {
+  "locking_A": [
+   0.447,
+   0.381,
+   0.51
+  ],
+  "locking_B": [
+   0.172,
+   0.086,
+   0.269
+  ],
+  "selectivity": [
+   0.274,
+   0.167,
+   0.375
+  ],
+  "selectivity_minus_pairwise": [
+   0.089,
+   -0.01,
+   0.182
+  ],
+  "lag_A": -0.44,
+  "speed_into_A_shared_B": [
+   0.229,
+   0.477,
+   0.242
+  ],
+  "updown_selectivity_minus_pairwise": [
+   0.084,
+   -0.013,
+   0.178
+  ]
+ }
+}

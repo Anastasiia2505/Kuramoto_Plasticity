@@ -1,0 +1,44 @@
+{
+ "k10_p0|pairwise": {
+  "align": 0.466,
+  "lag": -0.775
+ },
+ "k10_p0|updown": {
+  "align": 0.605,
+  "lag": -0.342
+ },
+ "k10_p0|pairwise K, updown v": {
+  "align": 0.642,
+  "lag": -0.361
+ },
+ "k10_p0|pairwise, updown v on stored->stored": {
+  "align": 0.462,
+  "lag": -0.79
+ },
+ "k10_p0|pairwise, updown v on unstored->stored": {
+  "align": 0.552,
+  "lag": -0.576
+ },
+ "k10_p0|pairwise, updown v on stored->unstored": {
+  "align": 0.55,
+  "lag": -0.612
+ },
+ "k10_p0|pairwise, updown v on unstored->unstored": {
+  "align": 0.524,
+  "lag": -0.66
+ },
+ "k10_p0|pairwise, unstored->stored cut": {
+  "align": 0.591,
+  "lag": -0.136
+ },
+ "k10_p0|updown, unstored->stored cut": {
+  "align": 0.591,
+  "lag": -0.168
+ },
+ "k10_p0|K,Ku,v,vu unstored->stored": [
+  0.019,
+  0.029,
+  0.318,
+  0.631
+ ]
+}
