@@ -56,7 +56,7 @@ and rise times of strongly lagging conditions are not comparable.
   pairwise and v = 0.14 become equal (0.58, 0.57) and the pairwise leak grows (0.25). So the advantage over v = 0.14 is not robust to this choice.
 - **Storage noise D = 0.2.** With D of 0.1 or less the unstored oscillators also bind to each other during storage.
 - **The 1/N in A_i.** A group of 30 in 100 gives A_i of at most about 0.3, so glial speeds stay near 0.17. The weak glial result is partly this scaling, not only the rule being per neuron.
-- K and v are frozen after storage, as a stand-in for consolidation.
+- K and v are frozen after storage, as a stand-in for consolidation. `consolidation/` tests a slow reference weight instead.
 - One value of alpha_v, rho, group size and group layout. In these runs the two stored groups do not overlap; overlap is tested below.
 - Not included: a rule driven by the lateness of each input (S_ij = sin(Psi_i - theta_j')).
 

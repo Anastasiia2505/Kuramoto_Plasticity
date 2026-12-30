@@ -1,0 +1,1 @@
+for x in "tagged 32" "sw_random 32" "sw_local 32" "second 32" "always 16" "rest 16" "always_long 16" "always_frozen 16" "nostore 32" "second_gated 32"; do python3 run_consol.py $x || echo FAIL $x; done
