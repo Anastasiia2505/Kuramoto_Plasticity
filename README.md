@@ -30,6 +30,7 @@ code/                         Python scripts (numpy + matplotlib)
     recall_store_cue/         store a group, cue part of it: recall under each velocity rule, all-to-all; two overlapping groups
       consolidation/          the same test without the freeze: K and v are pulled to a slow reference weight
     recall_sparse/            the same recall test on small-world and modular networks, plus ring pictures and animations
+  4_neuron_basics/            first steps in NEURON: one cell, two cells with a delay, a six-cell ring (has its own README)
 
 results/                      figures (.png) and saved data (.npz/.json), same structure as code/
 ```
@@ -40,6 +41,8 @@ results/                      figures (.png) and saved data (.npz/.json), same s
 pip install -r requirements.txt
 python code/3_ring/simulations/Ring_simulation.py
 ```
+
+The scripts in `code/4_neuron_basics/` also need NEURON: `pip install neuron`.
 
 Scripts write their figures and `.npz` files to the current directory; move them into the
 matching `results/` folder to keep things tidy.
