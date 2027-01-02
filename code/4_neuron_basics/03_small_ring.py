@@ -142,3 +142,5 @@ axes[0].set_title("Voltage (mV) of each cell. Dashed line: cell 0 fires", loc="l
 axes[-1].set_xlabel("time (ms)")
 fig.savefig("03_small_ring.png", dpi=150)
 print("saved 03_small_ring.png")
+
+plt.show()           # opens the picture in a window. Close it to end the script

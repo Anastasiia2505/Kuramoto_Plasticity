@@ -108,3 +108,5 @@ for ax in (ax_v, ax_i):
     ax.grid(alpha=0.2)
 fig.savefig("01_single_cell_spike.png", dpi=150)
 print("saved 01_single_cell_spike.png")
+
+plt.show()           # opens the picture in a window. Close it to end the script

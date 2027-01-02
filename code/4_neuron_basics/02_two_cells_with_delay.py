@@ -123,3 +123,5 @@ for ax in (ax_v, ax_g):
     ax.grid(alpha=0.2)
 fig.savefig("02_two_cells_with_delay.png", dpi=150)
 print("saved 02_two_cells_with_delay.png")
+
+plt.show()           # opens the picture in a window. Close it to end the script
